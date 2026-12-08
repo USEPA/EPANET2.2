@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # EPANET 2.2
 
 ![image37](https://user-images.githubusercontent.com/2470152/154551849-57d48b9d-2ea6-4a0f-90fd-3132c8c2aa8d.png)
